@@ -8,8 +8,8 @@
   * [😶‍🌫️ Races](races.md)
   * [🎎 Classes](classes.md)
   * [🖐️ Skills](skills.md)
-  * [🛡️ Equipment](equipment.md)
 <!--  * 🎨 _Details_-->
+* [🎒 Equipment](equipment.md)
 * [⛰️ Adventuring](adventuring.md)
 * [⚔️ Combat](combat.md)
 * [✨ Magic](magic.md)
@@ -18,6 +18,7 @@
 **GM**
 
 * 🧑‍⚖️ _GMing_
+  * [🪤 Traps and Discoveries](traps.md)
 * ⚖️ _Rulings_
 * [🛠️ Table Rules](tablerules.md)
 * 🧌 _Monsters_
