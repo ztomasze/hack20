@@ -22,7 +22,7 @@
 **GM**
 
 * 🧑‍⚖️ _GMing_
-  * [🪤 Traps and Discoveries](traps.md)
+<!--  * [🪤 Traps and Discoveries](traps.md)-->
 * ⚖️ _Rulings_
 * [🛠️ Table Rules](tablerules.md)
 * 🧌 _Monsters_
