@@ -45,14 +45,12 @@ If you are a spellcaster and wear armor or a shield with which you are not profi
 
 ## Shields
 
-See [Weapons: Weapon Size](weapons.md#weapon-size) for more regarding size.
-
-| Shield | Shield AC | Cost (gp) | Type | Slots | Size | Special rules |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Buckler** | 1 | 5 | Light | 1 | 2 | With this small shield strapped to your forearm, you can still use your offhand to manipulate objects. You can make two-handed ranged attacks, such as with a bow or crossbow, or make an offhand unarmed melee attack, but you cannot wield an offhand weapon or make two-handed melee weapon attacks. Can be made of metal or wood. |
-| **Wooden** | 1* | 10 | Medium | 1 | 3 | You can clumsily manipulate or carry light items in the same hand you use to wield this round wooden shield, but you cannot wield a weapon in that hand.  When you are hit by a melee attack, you can choose to destroy (sunder) the shield as a triggered action to negate all but 1 damage from that attack. |
-| **Metal** | 2 | 20 | Medium | 2 | 4 | This metal kite shield is too heavy to use the hand that wields it for anything else. |
-| **Tower** | 4 | 30 | Heavy | 3 | 6 | This tall wooden scutum shield protects you from knee to chin. The shield is too heavy to use the hand that wields it for anything else. |
+| Shield | Shield AC | Cost (gp) | Type | Slots | Special rules |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| **Buckler** | 1 | 5 | Light | 1 | With this small shield strapped to your forearm, you can still use your offhand to manipulate objects. You can make two-handed ranged attacks, such as with a bow or crossbow, or make an offhand unarmed melee attack, but you cannot wield an offhand weapon or make two-handed melee weapon attacks. Can be made of metal or wood. |
+| **Wooden** | 1* | 10 | Medium | 2 | You can clumsily manipulate or carry light items in the same hand you use to wield this round wooden shield, but you cannot wield a weapon in that hand.  When you are hit by a melee attack, you can choose to destroy (sunder) the shield as a triggered action to negate all but 1 damage from that attack. |
+| **Metal** | 2 | 20 | Medium | 2 | This metal kite shield is too heavy to use the hand that wields it for anything else. |
+| **Tower** | 4 | 30 | Heavy | 3 | This tall wooden scutum shield protects you from knee to chin. The shield is too heavy to use the hand that wields it for anything else. |
 
 ### Shield Bash
 
