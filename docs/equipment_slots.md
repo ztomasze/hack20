@@ -43,7 +43,7 @@ You can carry some items strapped to your body such that they are always within 
 
 ## Worn Items
 
-Worn items are free to carry, within reason. A humanoid is limited to 14 possible **worn item slots**, which do not count against your encumbrance limit.
+Worn items are free to carry, within reason. A humanoid is limited to 15 possible **worn item slots**, which do not count against your encumbrance limit.
 
 * If reasonable, you may be able to wear more than one item per slot. For example, you could wear a ring on every finger, but you could not wear two pairs of boots.
 * However, you can only benefit from one magical item in each worn item slot. For example, donning a second magic ring on the same hand or donning a magic shirt in your clothing slot while already wearing a magic kilt means neither items grants its effect.
@@ -53,6 +53,7 @@ Worn item slots include:
 <!-- markdownlint-disable MD004-->
 + 1 x **clothing**: shirt, vest, vestment, dress, kilt, and/or pants
 + 1 x **body**: suit of [armor](armor.md) or robe, worn over clothing
++ 1 x **shield**: while so worn or equipped, a shield limits what you can do with the corresponding hand, as per [Shields](armor.md#shields).
 <!-- markdownlint-enable MD004 -->
 
 * 1 x **head**: circlet, crown, hat, headband, helmet, or phylactery

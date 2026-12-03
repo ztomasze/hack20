@@ -1,68 +1,5 @@
 # Equipment
 
-## Armor Class
-
-Your **armor class** (AC) determines how difficult you are to hit in combat.
-
-Your AC = armor AC + shield AC + dodge AC + cover AC + untyped bonuses to AC
-
-* **Armor AC:** Start with your highest armor AC or 10 if you are unarmored. For example, while some armor combinations are unreasonable, you might wear a padded gambeson (AC 11) under your plate mail (AC 16). Similarly, you might wear leather armor (AC12) but then receive the Mage Armor spell (AC13). Apply only the single highest armor AC value available to you.
-* **Shield AC:** Add your shield AC (if any). Again, apply only your highest shield AC value.
-* **Dodge AC:** Add your DEX score, with the following caveats:
-  * A positive dodge AC bonus cannot raise your total AC above 15.
-  * If your DEX score is negative, reduce the penalty by (armor's AC - 10). For example, if you are wearing leather armor (AC 12) with -3 DEX, your dodge AC is -1, for a total AC of 11.  If you instead wore ring mail or heavier armor (AC 13 or higher), your dodge AC would be 0.
-  * Certain class abilities may allow you add other bonuses to dodge AC or change the upper limit of your dodge AC.
-* **Cover AC:** Is situational. See [Combat: Cover](combat.md#cover).
-* **Other bonuses:** Most often come from [Magic: Bonuses](magic.md#bonuses)
-
-Magically enchanted armor and shields grant their magical bonuses to their respective armor AC or shield AC rather than to your total AC.
-
-### Strength Requirement
-
-Disregarding any magical bonuses on them, the AC granted by a physical armor + physical shield cannot exceed 13 + STR. If you do not meet this requirement, you are encumbered and cannot cast spells.
-
-For example, if you have -3 STR, you cannot wear any armor without penalty. You must have at least +3 STR to wear plate mail, or +5 STR to also carry a metal shield.
-
-### Armor Proficiency
-
-If you are a spellcaster and wear armor or a shield with which you are not proficient, you cannot cast spells.
-
-### Armor
-
-| Armor | Armor AC | Cost (gp) | Type | Slots | Equivalents |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **(unarmored)** | 10 | - | - | - | |
-| **Padded** | 11 | 5 | Light | 1\* | _gambeson_, _quilted_ |
-| **Leather** | 12 | 10 | Light | 2\* | _jack of plate_ |
-| **Ring mail** | 13 | 30 | Medium | 3\* | studded leather, hide, chain shirt, brigandine |
-| **Chain mail** | 14 | 75 | Medium | 4\* | scale mail, breastplate, _cuirass_ |
-| **Splint mail** | 15 | 150 | Heavy | 5\* | banded mail, half plate |
-| **Plate mail** | 16 | 400 | Heavy | 6\* | field plate, full plate |
-
-* Any suit of armor optionally includes a helmet, gloves, and boots of similar material.
-* Your armor may impose penalties on certain activities. For example, medium or heavier armor may impose disadvantage on stealth and swimming.  You cannot swim at all in heavy armor.
-* Armor only takes up equipment slots when carried, but not when it is worn.
-
-### Shields
-
-See _Weapons_ for more on size.
-
-| Shield | Shield AC | Cost (gp) | Type | Slots | Size | Special rules |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Buckler** | 1 | 5 | Light | 1 | 2 | With this small shield strapped to your forearm, you can still use your offhand to manipulate objects. You can make two-handed ranged attacks, such as with a bow or crossbow, or make an offhand unarmed melee attack, but you cannot wield an offhand weapon or make two-handed melee weapon attacks. Can be made of metal or wood. |
-| **Wooden** | 1* | 10 | Medium | 1 | 3 | You can clumsily manipulate or carry light items in the same hand you use to wield this round wooden shield, but you cannot wield a weapon in that hand.  When you are hit by a melee attack, you can choose to destroy (sunder) the shield as a triggered action to negate all but 1 damage from that attack. |
-| **Metal** | 2 | 20 | Medium | 2 | 4 | This metal kite shield is too heavy to use the hand that wields it for anything else. |
-| **Tower** | 4 | 30 | Heavy | 3 | 6 | This tall wooden scutum shield protects you from knee to chin. The shield is too heavy to use the hand that wields it for anything else. |
-
-#### Shield Bash
-
-In a pinch, you can use a medium shield as a primary or offhand weapon.
-
-| Bash attacks | Damage | Properties |
-| :---- | :---- | :---- |
-| medium shield | d3 | Melee |
-| medium spiked shield | d4 | Melee |
-
 ## Weapons
 
 Weapons are categorized primarily by their **type**:
@@ -203,3 +140,83 @@ When you have no weapon in hand, you can still attack unarmed.
 | punch, kick, choking | d2 | 0 | Melee, Special(nonlethal) |
 | gauntlet | d2 | 0 | Melee |
 | spiked gauntlet, cestus | d3 | 1 | Melee |
+
+## Gear
+
+### Base Gear
+
+You are assumed to start with any of these items that you want. They do not take up any equipment slots if worn.
+
+| Item | Worn Item Slot |
+| :---- | :---- |
+| one set of clothes, such as wool or leather breeches and a linen shirt with a light wool vest or jacket. | clothing |
+| a sturdy belt | waist |
+| footwear, such as a pair of boots or sandals | feet |
+| a cap, hat, or hood to protect you from the elements | head |
+| a cloak | shoulders |
+| a backpack or similar bag | pack |
+| a coin purse, usually tucked into your clothes | purse |
+| some belt loops, straps, ties, or weapon sheathes | (provides your seven quick slots) |
+
+### Gear Table
+
+* Item with slot requirement marked with a \* takes up no slots when worn.
+
+| Item | Cost | Slots | Description |
+| :---- | :---- | :---- | :---- |
+| **Acid** | 25 gp | 1 | Burns flesh and organic materials, dealing 1d8 damage twice and prevents any regeneration during that time. See Flask Weapons. |
+| **Alchemist's Fire** | 50 gp | 1 | A fist-sized greasy leather sack designed to split open on a hard impact. When the goo inside is exposed to air, it immediately bursts into flames, dealing 1d8 damage per round for a scene.  See Flask Weapons. |
+| **Backpack** | 2 gp | 1* | Carry up to 15 slots of equipments in this container. Might be styled as a satchel, haversack, or other carry bag. |
+| **Bedroll** | 1 sp | 1 | This bit of padding plus its accompanying simple blanket beats sleeping directly on the cold ground or on the hard floor of an inn's common room. |
+| **Caltrops** (small sack) | 5 sp | 1 | Scatter in a tiny area. Living creatures who step on one take 1 damage and can only move at half speed for the scene. |
+| **Candle** | 5 cp | 1/10 | Illuminates in a close aura for 1 hour. Goes out if dropped, but it can be placed on the ground as a minor action. Usually purchased in bundles of 10 for 5 sp. |
+| **Chalk / Charcoal** | 1 sp | 1/10 | A small stick of chalk or charcoal. Useful for producing marks, glyphs, or rubbings. |
+| **Cloak** | 5 sp | 1* | This oiled or waxed cloak, poncho, or coat can protect you from rain, wind, or chill weather. In a pinch, it can also serve as a tarp or second blanket when sleeping rough. |
+| **Clothes** | 1 gp* | 1* | The default clothes are those of a traveler or adventurer. You might carry an additional set of clothes, especially for a specific role or purpose. Examples include the outfit of an artisan, courtier, entertainer (costume), noble, peasant, priest, or scholar. Such clothes might vary from 1 sp to 100 gp or more. |
+| **Clothes, winter** | 2 gp | 1 | This additional layer of clothing helps protect you from cold weather. this might include wool socks, sheepskin leggings, a thick jacket, scarf, gloves, and cap. These heavy clothes take up an equipment slot whether worn or not. |
+| **Coin purse** | 2 sp | 1* | Your first 100 coins (or coin-like items) are free to carry while you wear this coin purse. (Capacity: 100 coins) |
+| **Crowbar** | 5 sp | 1 | Advantageous for opening stuck portals and large containers. |
+| **Flask, bottle, or jar** | 3 sp | 1 | |
+| **Grappling hook** | 1 gp | 1 | Don't forget the rope to go with it. |
+| **Healer's kit** | 5 gp | 1 (10) | This sturdy leather box is filled with bandages, needle and thread, ointments, and salves.  When you make a first aid check, you can expend one of its 10 uses to gain advantage. |
+| **Healing potion** | 25 gp | 10 | When consumed or fed to another as an action, heals HP equal to d4 + the imbiber's level (HD). |
+| **Holy symbol** | | | |
+| **Holy water** (flask) | 5 gp | 1 | Burns undead or fiends like acid. See Flask Weapons. |
+| **Iron spike** | 1 sp | 1/10 | Used to hold open doors or as a piton to secure a rope. Best to have a hammer to pound them in, but you can use another spike in a pinch. Usually purchased in bundles of 10 for 1 gp. |
+| **Lantern, bullseye** | - | 1 | |
+| **Lantern, hooded** | 5 gp | 1 | Protects a candle-sized flame from flickering or being blown out. Burns for 1 hour five times on one flask of oil or five candles. Can break if dropped, but it can be placed safely on the ground as a minor action. |
+| **Mess kit** | 5 sp | 1 | A small lidded pot, pan, bowl, and cup, with a fork, knife, and spoon. Can be nested inside each other to form a compact bundle. |
+| **Mirror** | 5 gp | 1 | Hand-sized, polished steel or silver. |
+| **Oil** (flask) | 5 sp | 1 (5) | One of its 5 uses can be used to fill a lantern or to create a torch with rags & a stout stick. If a full flask is splashed or thrown onto a creature and then lit, the burning oil deals 1d8 damage twice. Before throwing, you can spend an action to stuff the flask with a wick, which lights when touched to flame. See Flask Weapons. |
+| **Paper / Parchment** (sheet) | 2 sp | 1/2 | For scribing, tracing, rubbings, or origami. |
+| **Pole** | 5 sp | 3 | 10' wooden |
+| **Pouch** | | | |
+| **Quiver** | 1 gp | 1 | Built to hold either arrows, bolts, or stones (which only costs 5 sp). |
+| **Rations** | 5 sp | 1 | Also called iron rations or trail rations, this is enough preserved food one person for one day. (A day's worth of fresh food will either be cheaper or much tastier.) |
+| **Rags** | - | 1 | |
+| **Rope** | 1 gp | 1 | Hemp.  Long enough to reach a far distance (~50 to 75 feet). |
+| **Sack** | 2 sp | 1 (4) | Lets you carry 4 equipment slots in one hand. |
+| **Scroll case** | 5 gp | 1 | Comes with 5 blank sheets and can hold up to 10 total sheets of paper or parchment. Also includes a compartment for writing supplies: a pen or quill, blotting paper or sand, sealing wax, seal, and a small resealable bottle of ink. |
+| **Shovel** | 5 sp | 1 | Makes digging much faster and easier. |
+| **Smelling Salts** | 1 gp | 1/10 | Also called spirit of hartshorn, an application will heal a creature from 0 hp to 1 hp. |
+| **Soap** | 2 cp | 1/10 | A small bar, useful for cleaning. |
+| **Tools** (X) | 5 gp | 1 | Tools necessary to practice a specific craft or trade. You must buy a separate set for each craft. Thieves' tools are particularly valuable to any adventurer looking to pick a lock or disable a trap. |
+| **Torch** | 1 sp | 1 | Illuminates a near aura of light for one hour. Can combine 3 for a stationary 8-hour campfire that can't be moved and illuminates a near aura. |
+| **Vial** | 1 gp | 1/10 | For small amounts of liquid, such as potions, poisons, or ink. |
+| **Waterskin** | 5 sp | 1 | Can carry water, wine, or other drink. |
+
+<!--
+
+bell, whistle
+ a couple strips of cloth and a couple leather thongs (for bandages, tying things onto your pack, etc.)
+rags
+strips
+gloves - When you don't want to touch something with your bare hands, you'll be glad you have a pair to sturdy leather work gloves
+* Pouch (pockets, bandolier, sporran)
+* flint, steel, and a bit of tinder (use as an action to start a fire)
+
+* potion belt
+
+| **Spell Focus** | 2 gp | 1 | This can be a wand, staff (2 slots), pendant, crystal, spellbook, juju fetish, etc. You can draw or grasp it with the same hand you use to cast your spell. While it is in hand, you can, once per turn, reroll a 1 on a HD rolled to draw mana. |
+
+-->

@@ -108,7 +108,7 @@ As described under [Adventuring: Wounds](adventuring.md#wounds).
 
 ### Armor Class (AC)
 
-As described under [Equipment: Armor Class](equipment.md#armor-class).
+As described under [Armor: Armor Class](armor.md#armor-class).
 
 ### Equipment Slots
 

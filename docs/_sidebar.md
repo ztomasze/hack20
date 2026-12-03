@@ -11,6 +11,7 @@
 <!--  * 🎨 _Details_-->
 * [🎒 Equipment](equipment.md)
   * [🎰 Equipment Slots](equipment_slots.md)
+  * [🛡️ Armor](armor.md)
 * [⛰️ Adventuring](adventuring.md)
 * [⚔️ Combat](combat.md)
 * [✨ Magic](magic.md)

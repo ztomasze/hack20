@@ -46,7 +46,7 @@ The style of fighters and barbarians.
 The style of rangers and monks.
 
 * Add half your WIS (rounded down) to damage rolls with finesse weapons and ranged [weapons](equipment.md#weapons).
-* Add your WIS to DEX when computing your dodge [Armor Class](equipment.md#armor-class).
+* Add your WIS to DEX when computing your dodge [Armor Class](armor.md#armor-class).
 * Minimum starting HP: +0
 
 #### Cunning
@@ -87,7 +87,7 @@ The style of swashbucklers, assassins, and rogues.
 | **All Saves** | Gain a +2 bonus on all saves. This bonus does not stack with the bonus granted by any of the listed prerequisite feats. | Great Fortitude, Iron Will, or Lightning Reflexes | 1 |
 | **Cantrip** | Gain one cantrip. Choose whether you use INT, WIS, or CHA for any related spellcasting rolls. | | U |
 | **Deadly Accuracy** | Add one HD to an attack roll. The HD is expended on a 5 or higher. | | 1 |
-| **Dodge** | The max AC you can achieve when adding your dodge AC to your [Armor Class](equipment.md#armor-class) is 15 + level/2 (round down). | Acrobatics, Level 2+ | 1 |
+| **Dodge** | The max AC you can achieve when adding your dodge AC to your [Armor Class](armor.md#armor-class) is 15 + level/2 (round down). | Acrobatics, Level 2+ | 1 |
 | **Expertise** | Gain expertise in one [skill](skills.md) that you have proficiency in. | Expert | U |
 | **Great Fortitude** | Gain a +2 bonus on STR and CON saves. | | 1 |
 | **Immunity (X)** | You are immune to a given class of effects. Examples and their prerequisites include:<br>&bull; Charm (including compulsions) - Iron Will<br>&bull; Disease - Great Fortitude<br>&bull; Fear - Iron Will<br>&bull; Poison - Great Fortitude<br>Other options may be possible (talk to your GM). | Great Fortitude or Iron Will | U |

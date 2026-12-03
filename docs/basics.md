@@ -22,7 +22,7 @@ Occasionally an effect will grant you a numerical bonus or penalty to add to you
 
 ### Attack
 
-An **attack** is a special ability roll where the DC equals the [Armor Class](equipment.md#armor-class) (AC) of your target.
+An **attack** is a special ability roll where the DC equals the [Armor Class](armor.md#armor-class) (AC) of your target.
 
 See [Combat: Attack](combat.md#attack) for more.
 
