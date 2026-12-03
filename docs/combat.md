@@ -312,13 +312,14 @@ A quick action takes only a second or less of your attention and, at most, a bri
 
 Examples include:
 
-* draw a weapon or other handy item from a [quick slot](equipment_slots.md#quick-slots)
+* move an item from a [quick slot](equipment_slots.md#quick-slots) to your hand or vice versa, such as:
+  * draw a weapon or handy item
+  * stow an item into a pouch or sheath on your belt
+  * don or doff a shield
 * pick up an item
-* stow an item into a pouch or sheath on your belt
 * place an object gently on the ground
 * open or close a door
 * pull a lever
-* don or doff a shield
 * load a sling or hand crossbow
 
 ## Free Actions
