@@ -1,12 +1,12 @@
 # Equipment Slots
 
-Equipment is carried in terms of **slots**. A slot is a composite measure of both weight and bulk. It usually represents about 5 pounds or the volume of your forearm and fist.
+Equipment is carried in terms of **slots**. A slot is a composite measure of both weight and bulk. One slot usually represents about 5 pounds or the volume of your forearm and fist.
 
 * Unless otherwise noted, each item takes up 1 slot.
-* Some larger items take up multiple slots.
+* Large items can take up multiple slots.
 * Up to 2 small (roughly fist-sized) items can be placed in one slot, such as a pair of daggers.
 * Up to 10 tiny (roughly finger-sized) items can be placed in one slot, but only if they are in a container. This can be a mix of items of different types, such as 2 keys, 3 potion vials, 4 candles, and flint & steel in a pouch in the same slot.
-* Up to 200 coins or coin-like objects can be carried in one slot if they are in a container. This can include gems, rings, earrings, and similar items of high value. However, hunting around for a ring in a pouch of coins will take a minute; if you want to be able to recover such an item quickly, stow it as a tiny object in a quick slot.
+* Up to 200 coins or coin-like objects can be carried in one slot if they are in a container. This can include gems, rings, earrings, and similar items of high value. (Hunting around for a ring in a pouch of coins will take a minute; if you want to be able to recover a specific coin-like quickly, stow it as a tiny object in a quick slot.)
 
 ## Encumbrance
 
@@ -22,14 +22,15 @@ Carrying a lot of gear will encumber you:
 * Encumbrance limits or caps your speed, rather than directly halving it. This means that the first effect that halves your speed--such as [difficult terrain](combat.md#difficult-terrain), etc--is not cumulative with encumbrance (and the first two halvings are not cumulative with heavy encumbrance), but any further halving of your speed proceeds normally.
 * Much like wearing medium or heavy [armor](armor.md), being encumbered may also affect certain activities--such as stealth, swimming, etc--depending on the nature of the load you are carrying. For example, you usually swim at disadvantage while encumbered, and you will sink if you are heavily encumbered.
 * Beyond the first few items you carry individually in [quick slots](#quick-slots), you must place equipment in appropriate [containers](#containers) to be able to carry it, as explained below.
-* [Worn items](#worn-items) do not contribute to encumbrance.
+* [Worn items](#worn-items) do not contribute to encumbrance, but any items currently held in your hands still do.
+* You cannot carry more gear than your available slots (quick slots + worn items slots + an item held in each hand).
 
 ## Oversized Items
 
-Carrying bulky items gets awkward fast, even if the weight along does not encumber you. While exceptions may exist for particularly compact heavy items, in general:
+Carrying bulky items gets awkward fast, even if the weight alone does not encumber you. While exceptions may exist for particularly compact heavy items, in general:
 
-* If you carry up to two items that require 2 slots or more without hindrance. If you carry three such items, you are encumbered. If you carry four or more, you are heavily encumbered.
-* You can only carry items that require 3 slots or more in your hands, as they are too long or unwieldy to sheathe or strap to you in a quick slot or to stow into a mundane container like a backpack or sack. (You might carry a bit of rope to tie the item to you so it dangles below you while climbing, though.)
+* Items that require 2 or more slots often don't fit easily into containers. You can carry up to two such items without hindrance. If you carry three such items, you are encumbered. If you carry four or more, you are heavily encumbered.
+* Items that require 3 or more slots are too long or unwieldy to sheathe or strap to you in a quick slot or to stow into a mundane container like a backpack or sack. You can only carry such items in your hands. (You might carry a bit of rope to tie the item to you so it dangles below you while climbing, though.)
 
 ## Quick Slots
 
@@ -37,15 +38,15 @@ You can carry some items strapped to your body such that they are always within 
 
 * You have 7 quick slots that you can use to store such handy items. You can draw an item from a quick slot as a [quick action](combat.md#quick-actions).
 * The specific items you carry at the ready in this way must still be reasonable. For example, carrying seven handy longswords is not really reasonable, but carrying a longbow (2 slots), quiver, two shortswords, belt pouch, and an unlit torch within quick reach is more believable.
-* Items currently in your hands do not count against your quick slot limit, but they do count against your total number of carried slots.
+* Items currently in your hands do not count against your quick slot limit, but they do count against your total encumbrance.
 * Quick slots are usually tracked on the front or first page of your character sheet, while additional stowed gear is tracked on the back or second page.
 
 ## Worn Items
 
 Worn items are free to carry, within reason. A humanoid is limited to 14 possible **worn item slots**, which do not count against your encumbrance limit.
 
-* If reasonable, you may be able to wear more than one item per slot, such as a ring on every finger, but not two pairs of boots.
-* However, you can only benefit from one magical item in each worn item slot. For example, donning a second magic ring on the same hand or donning a magic shirt in your clothing slot while already wearing a magic kilt grants no effect.
+* If reasonable, you may be able to wear more than one item per slot. For example, you could wear a ring on every finger, but you could not wear two pairs of boots.
+* However, you can only benefit from one magical item in each worn item slot. For example, donning a second magic ring on the same hand or donning a magic shirt in your clothing slot while already wearing a magic kilt means neither items grants its effect.
 
 Worn item slots include:
 
@@ -70,7 +71,7 @@ Worn item slots include:
 * 1 x **pack**: backpack, haversack, or satchel, usually worn on your back or slung over a shoulder
 * 1 x **purse**: coin purse, usually tucked into your clothing
 
-When you doff and stow a worn item, it takes up equipment slot space again.
+When you doff and stow a worn item, it takes up equipment slot space and counts against your encumbrance again.
 
 ## Containers
 
