@@ -9,7 +9,7 @@
   * [🎎 Classes](classes.md)
   * [🖐️ Skills](skills.md)
   * [🛡️ Equipment](equipment.md)
-  * 🎨 _Details_
+<!--  * 🎨 _Details_-->
 * [⛰️ Adventuring](adventuring.md)
 * [⚔️ Combat](combat.md)
 * [✨ Magic](magic.md)
