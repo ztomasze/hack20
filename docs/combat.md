@@ -125,7 +125,7 @@ Performing an attack of your choice on your turn typically requires a major Atta
 
 To make a single attack:
 
-* Roll either STR or DEX, depending on the nature of your weapon. Melee attacks typically use STR while ranged attacks typically use DEX. However, certain weapon properties can change this.  For example, you can use DEX to make a melee attack with a finesse weapon or STR to make a ranged attack with a throwable weapon. See [Weapons](equipment.md#weapons) for more.
+* Roll either STR or DEX, depending on the nature of your weapon. Melee attacks typically use STR while ranged attacks typically use DEX. However, certain weapon properties can change this.  For example, you can use DEX to make a melee attack with a finesse weapon or STR to make a ranged attack with a throwable weapon. See [Weapons](weapons.md) for more.
 * You must meet or exceed the AC of your target to hit with your attack.
 * On a success (hit), roll your weapon damage die and deal that amount to your target. Some class features--particularly [fighting styles](classes.md#fighting-styles)--or weapon features let you add to this damage.
 * Regardless of AC, a natural 20 always hits and a natural 1 always misses.  If a natural 20 would already hit, you also score a **critical hit** and deal max damage.

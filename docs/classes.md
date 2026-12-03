@@ -37,7 +37,7 @@ At level 1:
 
 The style of fighters and barbarians.
 
-* Add half your STR (rounded down) to damage rolls with melee and throwable [weapons](equipment.md#weapons).
+* Add half your STR (rounded down) to damage rolls with melee and throwable [weapons](weapons.md).
 * When you expend a HD to recover HP, you recover d8+CON if your CON is positive (instead of 1d8, min: CON).
 * Minimum starting HP: +1
 
@@ -45,7 +45,7 @@ The style of fighters and barbarians.
 
 The style of rangers and monks.
 
-* Add half your WIS (rounded down) to damage rolls with finesse weapons and ranged [weapons](equipment.md#weapons).
+* Add half your WIS (rounded down) to damage rolls with finesse weapons and ranged [weapons](weapons.md).
 * Add your WIS to DEX when computing your dodge [Armor Class](armor.md#armor-class).
 * Minimum starting HP: +0
 
@@ -53,7 +53,7 @@ The style of rangers and monks.
 
 The style of swashbucklers, assassins, and rogues.
 
-* _Sneak Attack:_ If you have advantage on an attack roll, if your attack would automatically hit, or if your target is threatened in melee by another adversary while you attack from within one measure (1M) without disadvantage, your attack deals an extra (1d6 + level) damage. To gain this benefit, you must attack with a finesse, thrown, or non-Massive ranged [weapon](equipment.md#weapons), and your target must be a living creature with vital areas that are within reach of your weapon. Undead, constructs, oozes, plants, swarms, incorporeal creatures, and creatures immune to critical hits lack vital areas to attack. You can only sneak attack once per turn (yours or another's).
+* _Sneak Attack:_ If you have advantage on an attack roll, if your attack would automatically hit, or if your target is threatened in melee by another adversary while you attack from within one measure (1M) without disadvantage, your attack deals an extra (1d6 + level) damage. To gain this benefit, you must attack with a finesse, thrown, or non-Massive ranged [weapon](weapons.md), and your target must be a living creature with vital areas that are within reach of your weapon. Undead, constructs, oozes, plants, swarms, incorporeal creatures, and creatures immune to critical hits lack vital areas to attack. You can only sneak attack once per turn (yours or another's).
 * Minimum starting HP: -1
 
 ### Warrior Talents
@@ -102,7 +102,7 @@ The style of swashbucklers, assassins, and rogues.
 
 | Warrior Feat | Effect | Prereq | Limit |
 | :---- | :---- | :---- | :---- |
-| **Brawler** | You gain several benefits when making [unarmed attacks](equipment.md#unarmed-attacks):<br>&bull; You deal +d damage with unarmed attacks and you can choose to deal lethal damage. For example, your barehanded unarmed attack deals d3 and a cestus punch deals d4.<br>&bull; If you have the Intuitive fighting style, your barehanded unarmed attacks gain another +d (to d4).<br>&bull; At level 5, your unarmed attacks gain another +d.<br>&bull; Even if your hands are full, you can make a single unarmed attack using a kick, knee, elbow, etc.<br>&bull; If both your hands are free to punch, you can either gain the benefits of [two-weapon fighting](combat.md#two-weapon-fighting) or make a single unarmed attack with one hand and add the damage die (with no other bonuses) of your offhand.<br>&bull; You are considered armed for the purposes of [threatening](combat.md#threatening) adjacent foes. | | 1 |
+| **Brawler** | You gain several benefits when making [unarmed attacks](weapons.md#unarmed-attacks):<br>&bull; You deal +d damage with unarmed attacks and you can choose to deal lethal damage. For example, your barehanded unarmed attack deals d3 and a cestus punch deals d4.<br>&bull; If you have the Intuitive fighting style, your barehanded unarmed attacks gain another +d (to d4).<br>&bull; At level 5, your unarmed attacks gain another +d.<br>&bull; Even if your hands are full, you can make a single unarmed attack using a kick, knee, elbow, etc.<br>&bull; If both your hands are free to punch, you can either gain the benefits of [two-weapon fighting](combat.md#two-weapon-fighting) or make a single unarmed attack with one hand and add the damage die (with no other bonuses) of your offhand.<br>&bull; You are considered armed for the purposes of [threatening](combat.md#threatening) adjacent foes. | | 1 |
 | **Deadly Damage** | Add a roll of one (max) unexpended HD to the damage you deal with a weapon attack. The HD is expended on a 5 or higher. | | 1 |
 | **Dual Wielder** | When two weapon fighting, your attack penalty reduced by 2 for each hand (usually from -2/-4 to -0/-2). You can draw an offhand weapon as part of the same action you use to draw your primary weapon. | DEX 3+ | 1 |
 | **Evasion** | When you are subjected to an effect that allows you to make a DEX save to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail. | Acrobatics or Lightning Reflexes; Level 5+ | 1 |

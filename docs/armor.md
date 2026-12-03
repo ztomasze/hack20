@@ -45,7 +45,7 @@ If you are a spellcaster and wear armor or a shield with which you are not profi
 
 ## Shields
 
-See [Weapons](weapons.md) for more regarding size.
+See [Weapons: Weapon Size](weapons.md#weapon-size) for more regarding size.
 
 | Shield | Shield AC | Cost (gp) | Type | Slots | Size | Special rules |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
