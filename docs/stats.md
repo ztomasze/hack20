@@ -112,7 +112,7 @@ As described under [Equipment: Armor Class](equipment.md#armor-class).
 
 ### Equipment Slots
 
-As described under [Equipment: Encumbrance](equipment.md#encumbrance).
+As described under [Equipment Slots: Encumbrance](equipment_slots.md#encumbrance).
 
 ### Experience Points (XP)
 

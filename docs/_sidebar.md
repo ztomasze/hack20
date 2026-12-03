@@ -10,6 +10,7 @@
   * [🖐️ Skills](skills.md)
 <!--  * 🎨 _Details_-->
 * [🎒 Equipment](equipment.md)
+  * [🎰 Equipment Slots](equipment_slots.md)
 * [⛰️ Adventuring](adventuring.md)
 * [⚔️ Combat](combat.md)
 * [✨ Magic](magic.md)
